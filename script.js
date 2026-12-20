@@ -84,25 +84,40 @@ const IMAGENES = {
 // "Escrito para ti" son originales. Con \n o saltos de línea reales se separan los versos.
 const REGALOS = [
   { titulo: 'Feliz Navidad, Paty',   texto: 'Empiezo por lo más obvio: feliz Navidad. Este árbol lo armé pensando en ti, regalo por regalo.' },
-  { titulo: 'Esa mañana de sol',     texto: 'Todavía me acuerdo de cómo te dio el sol en la cara, te reíste y te acomodaste el pelo. Esa mañana no se me borra.' },
-  { titulo: 'Lo primero que vi',     texto: 'Desde el primer instante supe que eras la persona más hermosa que había visto. Sigo pensando lo mismo.' },
+  { titulo: 'TE AMO MI NIÑA LINDA',  texto: 'I love you: Je t´aime; Ti amo; Eu te amo; Ich liebe dich; Я тебя люблю; 愛してる' },
+  { titulo: 'Sorpresa',              texto: 'Si llegaste hasta aqui perdon se me acabo la originalidad :c' },
   { titulo: 'Tus pómulos',           texto: 'Tienes unos pómulos hermosos y unos cachetes tan suaves que me dan ganas de quedarme ahí. Te lo digo en serio.' },
   { titulo: 'Tus ojitos',            texto: 'Cuando hablas de algo que te gusta, a tus ojitos les sale un brillo que no sé explicar. Lo busco cada vez que te veo.' },
   { titulo: 'Tu forma de hablar',    texto: 'Me fascina tu forma tan particular de hablar. Podrías explicarme cualquier cosa y yo escucharía hasta el final.' },
   { titulo: 'Concentrada',           texto: 'Me encanta verte concentrada mientras estudias. Pasas de estar muy seria a soltar una sonrisa que cambia todo el ambiente.' },
   { titulo: 'Tus caras',             texto: 'Haces gestos sin darte cuenta y cada uno me desarma. Menos mal que no lo notas, porque serías peligrosa.' },
-  { titulo: 'Cuando te enojas',      texto: 'Incluso cuando te enojas te sigues viendo increíble. Te lo digo aunque sé que te vas a enojar un poco más.' },
-  { titulo: 'Tus hechos',            texto: 'Dices que a veces eres brusca o que no sabes demostrar afecto. Pero tus hechos hablan, y lo que dicen es que me quieres.' },
-  { titulo: 'Paciencia',             texto: 'Cuando algo me duele, siempre buscas la manera de explicármelo con paciencia. Eso vale más de lo que crees.' },
-  { titulo: 'Un respiro',            texto: 'Cuando las cosas se ponen pesadas te conviertes en un respiro real. Gracias por eso.' },
+  { titulo: 'Isteregg',              texto: 'Si encontraste esta tienes el derecho a pedirme lo que tu desees y yo no me negare.' },
+  { titulo: 'Mi regalo',             texto: 'Aprovechando sho quiero: auidios tuyos, fotos tuyas, y si no es avaricia tu amorr.' },
+   { titulo: 'Tus manos',            texto: 'Agarrarte de la mano me quita el ruido de la cabeza en menos de un segundo.' },
+  { titulo: 'Cada día un poco más', texto: 'Creía que ya te quería mucho, hasta que pasas otro día conmigo y me doy cuenta de que se queda corto.' },
+  { titulo: 'Mi mejor coincidencia',texto: 'De toda la gente que podía cruzarse en mi camino, qué suerte haber coincidido contigo.' },
+  { titulo: 'Tu calma',             texto: 'Tienes ese efecto raro de tranquilizarme hasta cuando todo alrededor está hecho un lío.' },
+  { titulo: 'En tus ojos',          texto: 'Cuando te acercas mucho y me miras fijo, se me olvida hasta cómo se respira.' },
+  { titulo: 'Lo que me haces sentir',texto: 'Me haces sentir querido de una forma honesta, sin tener que adivinar ni dudar.' },
+  { titulo: 'Mi persona',           texto: 'Entre tanta gente de paso, tú eres la que quiero que se quede.' },
+  { titulo: 'Tu voz de cerca',      texto: 'Escucharte hablar bajito cuando estamos solos es de las cosas más bonitas que conozco.' },
+  { titulo: 'Cero dudas',           texto: 'Contigo no hay dudas ni vueltas: me encantas y te elijo todos los días.' },
+  { titulo: 'Mi primera idea',      texto: 'Cuando pasa algo bueno o algo malo, la primera persona a la que quiero contárselo siempre eres tú.' },
+  { titulo: 'Abrazarte fuerte',     texto: 'Si pudiera quedarme a vivir en un solo sitio, sería en un abrazo tuyo.' },
+  { titulo: 'Tu sonrisa',           texto: 'Tu sonrisa me arregla el día entero sin que tengas que decir una sola palabra.' },
+  { titulo: 'Lo bonito de ti',      texto: 'Me gustas por fuera, obvio, pero lo que más me tiene loco es cómo piensas y cómo quieres.' },
+  { titulo: 'Promesa simple',       texto: 'No te prometo cosas imposibles; te prometo estar aquí, cuidarte y quererte bien.' },
+  { titulo: 'Contigo todo',         texto: 'Cualquier plan normal se vuelve un recuerdo bonito solo porque estás ahí conmigo.' },
+  { titulo: 'Tu risa',              texto: 'Hacerte reír es oficialmente mi pasatiempo favorito.' },
+  { titulo: 'Mi debilidad',         texto: 'Me basta un mensaje tuyo para cambiarme el ánimo en segundos.' },
+  { titulo: 'Para el 10 de enero',  texto: 'Ojalá tus 20 sean tan bonitos como tú, y ojalá me dejes celebrarlos a tu lado.' },
+  { titulo: 'Gracias por quedarte', texto: 'Gracias por llegar cuando llegaste y por darme motivos reales para sonreír.' },
+  { titulo: 'Lo nuestro',           texto: 'Me encanta cómo se siente lo nuestro: natural, tranquilo y de verdad.' },
+  { titulo: 'Tu forma de querer',   texto: 'Se nota en lo pequeño, en cómo te preocupas y en cómo me miras. No cambies nunca.' },
+  { titulo: 'Siempre tú',           texto: 'Si volviera a empezar este año desde cero, te volvería a buscar a ti.' },
+  { titulo: 'Mi regalo de verdad',  texto: 'El mejor regalo de esta Navidad ya lo tengo y lleva tu nombre.' },
   { titulo: 'Nada extraordinario',   texto: 'No necesitas hacer nada extraordinario para dejarme pensando en ti. Con ser tú alcanza.' },
-  { titulo: 'Cada día',              texto: 'Cada día te conozco un poco más y me sigues pareciendo igual de especial. Eso es lo que más me sorprende.' },
   { titulo: 'Tu voz',                texto: 'Me encanta tu voz. Hay días en que oírla es lo mejor que me pasa.' },
-  { titulo: 'Tu sonrisa',            texto: 'Tienes una sonrisa hermosa y una risa bonita. Si pudiera guardar un solo sonido, guardaría tu risa.' },
-  { titulo: 'Una gran amiga',        texto: 'Antes de todo lo demás eres una gran amiga. Contigo puedo contar secretos y sé que los guardas con respeto.' },
-  { titulo: 'Tus mensajes',          texto: 'Me encanta cuando me mandas un mensaje. Se me nota en la cara y no hago nada por disimularlo.' },
-  { titulo: 'Tiempo para mí',        texto: 'Siempre tienes tiempo para mí, aunque tengas mil cosas por hacer. No lo doy por sentado.' },
-  { titulo: 'Tu letra',              texto: 'Hasta tu letra es bonita. Tendría que guardar tus apuntes, aunque no entienda nada de lo que dicen.' },
   { titulo: 'Cosas nuevas',          texto: 'Eres más pequeña que yo y aun así me enseñas cosas nuevas. No me lo esperaba y me encanta.' },
   { titulo: 'Tus veinte',            texto: 'El 10 de enero cumples 20 años. Ya estoy pensando en cómo hacer que ese día se sienta como tú: especial.' },
   { titulo: 'Para tus veinte',       texto: 'Que tus veinte empiecen con calma y con gente que te quiera bien. Yo me anoto en esa lista.' },
@@ -113,17 +128,17 @@ const REGALOS = [
   { titulo: 'Mi cosa favorita',      texto: 'De todas mis cosas favoritas, escribirte es la que más me gusta. Y esta vez me tomó un árbol entero.' },
 
   // Poemas de dominio público
-  { titulo: 'Hoy creo en Dios',      autor: 'Gustavo Adolfo Bécquer, Rima XVII',
+  { titulo: 'Hoy creo en Dios',      autor: 'Este nose de donde saco gemini',
     texto: `Hoy la tierra y los cielos me sonríen;
 hoy llega al fondo de mi alma el sol;
 hoy la he visto... la he visto y me ha mirado...
 ¡hoy creo en Dios!` },
-  { titulo: 'Por una mirada',        autor: 'Gustavo Adolfo Bécquer, Rima XXIII',
+  { titulo: 'Por una mirada',        autor: 'Este me gusto porque si soy',
     texto: `Por una mirada, un mundo;
 por una sonrisa, un cielo;
 por un beso... ¡yo no sé
-qué te diera por un beso!` },
-  { titulo: 'El amor que pasa',      autor: 'Gustavo Adolfo Bécquer, Rima X',
+qué haria por un beso tuyo!` },
+  { titulo: 'El amor que pasa',      autor: 'te amo rata',
     texto: `Los invisibles átomos del aire
 en derredor palpitan y se inflaman;
 el cielo se deshace en rayos de oro;
@@ -133,12 +148,12 @@ Oigo flotando en olas de armonía
 rumor de besos y batir de alas;
 mis párpados se cierran... ¿Qué sucede?
 ¡Es el amor que pasa!` },
-  { titulo: 'Una rosa blanca',       autor: 'José Martí, Versos sencillos',
+  { titulo: 'Una rosa blanca',       autor: 'Escrito para ti',
     texto: `Cultivo una rosa blanca
 en julio como en enero
 para el amigo sincero
 que me da su mano franca.` },
-  { titulo: 'Polvo enamorado',       autor: 'Francisco de Quevedo, Amor constante más allá de la muerte',
+  { titulo: 'Polvo enamorado',       autor: 'Esccrito para ti',
     texto: `su cuerpo dejará, no su cuidado;
 serán ceniza, mas tendrá sentido;
 polvo serán, mas polvo enamorado.` },
@@ -173,16 +188,16 @@ ya tengo la Navidad completa.` },
 
 // Adornos brillantes del árbol: cada uno guarda un mensaje. Puedes poner los que quieras.
 const ADORNOS = [
-  { titulo: 'Calma',                texto: 'Hasta la manera en que respiras cuando estás cerca me da calma.' },
-  { titulo: 'Después de lo serio',  texto: 'Pasas de estar súper seria explicando algo a soltar una sonrisa que cambia el ambiente. Esa sonrisa es mi parte favorita.' },
-  { titulo: 'Corazón chiquito',     texto: 'Se te hizo el corazón chiquito al verme así, y eso me demostró lo mucho que te importo.' },
-  { titulo: 'Mejores detalles',     texto: 'Contigo me nace querer ser mejor y fijarme en detalles que antes pasaba por alto.' },
-  { titulo: 'Aunque fuera un rato', texto: 'Cuando pasé un mal momento en mi casa, sentiste la necesidad de verme aunque fuera un rato. Eso no se me olvida.' },
-  { titulo: 'Corazón enorme',       texto: 'Detrás de ese carácter a veces brusco tienes un corazón enorme que se preocupa de verdad.' },
-  { titulo: 'Sin adornos',          texto: 'Tu forma de querer es real, sin poses ni adornos innecesarios. Y te lo digo desde un árbol lleno de adornos, qué ironía.' },
-  { titulo: 'Una paz distinta',     texto: 'Tenerte cerca cuando las cosas se complican me da una paz que no encuentro en otro lado.' },
-  { titulo: 'Entenderte',           texto: 'Cada vez entiendo mejor tu forma de ser, y eso solo hace que te quiera todavía más.' },
-  { titulo: 'Cuando explicas',      texto: 'Tienes una forma única y súper clara de explicar las cosas cuando estás metida en un tema. Podría escucharte horas.' },
+  { titulo: 'Pingüino en nieve',      texto: 'Si me tocara elegir un animal para este frío, sería uno que se quede pegado a tu abrigo todo el día.' },
+  { titulo: 'Vale por un café',      texto: 'Canjeable por un café caliente, un pan recién salido y cero apuros para conversar.' },
+  { titulo: 'Modo duende',           texto: 'Prometo no esconderte las cosas... al menos no hasta que termine diciembre.' },
+  { titulo: 'Diciembre con banda',   texto: 'Ya armé la playlist mental para el viaje largo; tú pones la opinión y yo el volante.' },
+  { titulo: 'Nieve de mentira',      texto: 'Aquí no nieva, pero si te ríes fuerte me hago la película de que estamos en una postal.' },
+  { titulo: 'Cupón de tregua',       texto: 'Válido para ganar una discusión sin dar argumentos, solo por el factor ternura.' },
+  { titulo: 'Estrella chueca',       texto: 'La punta del árbol siempre queda un poco torcida, igual que mis planes cuando me improvisas.' },
+  { titulo: 'Chocolate sin filtro',  texto: 'Con malvaviscos de más, aunque después nos quejemos del azúcar.' },
+  { titulo: 'Pista falsa',           texto: 'Este adorno no tiene moraleja profunda; solo quería recordarte que te vez mejor a mi lado.' },
+  { titulo: 'Cierre de año',         texto: 'No sabes cuanto deseo verte, espero podamos disfrutar juntos el proximo año viejo.' },
 ];
 
 // Bombillos grandes del árbol: cada uno guarda una idea de cita.
@@ -198,7 +213,7 @@ const CITAS = [
   { titulo: 'Noche de juegos',        texto: 'Juegos de mesa o de cartas con una apuesta chica: el que pierde invita el helado.' },
   { titulo: 'Galletas feas y bonitas', texto: 'Hornear galletas y decorarlas con lo que se nos ocurra. Las más feas son para mí, las bonitas para ti.' },
   { titulo: 'Amanecer',               texto: 'Madrugar un día solo para ver salir el sol y desayunar algo caliente después. Vale el sueño perdido.' },
-  { titulo: 'Tu cumpleaños',          texto: 'Para el 10 de enero: una tarde pensada solo para ti, con tu comida favorita, tu música y nada de prisa. Tú mandas, yo cumplo.' },
+  { titulo: 'Tu cumpleaños',          texto: 'Para el 10 de enero: Aunque no pueda estar contigo en tu dia mas importante, se que vas a disfrutar el regalo que estoy preparando para el 9' },
 ];
 
 /* =================================================================
